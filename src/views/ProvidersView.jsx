@@ -205,8 +205,7 @@ function ProvidersView() {
                             <DefaultButton
                                 label={`Recomprar todo (${totalRebuys})`}
                                 icon={'sync'}
-                                disabled={!totalRebuys}
-                                iconLeft
+                                type={!totalRebuys ? "disabled" : "default"}
                                 onClick={() => handleRebuyAll()}
                             />
                         </ButtonBelt>

@@ -197,7 +197,7 @@ function KioskView() {
                             icon="check"
                             onClick={handleSell}
                             customColor="bg-green-600"
-                            disabled={cartItems.length === 0}
+                            type={cartItems.length === 0 ? "disabled" : "default"}
                         />
 
                         <DefaultButton
@@ -205,7 +205,7 @@ function KioskView() {
                             icon="brush"
                             onClick={() => setCartItems([])}
                             customColor="bg-red-600"
-                            inversedIcon
+                            iconRotation="180deg"
                         />
                     </div>
                 </div>

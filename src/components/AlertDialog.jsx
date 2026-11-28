@@ -57,7 +57,6 @@ function AlertDialog({ title, label, icon, color }) {
                     icon={'check'}
                     label={'Aceptar'}
                     customColor={'bg-green-400'}
-                    iconLeft
                     onClick={() => closeDialog()}
                 />
             </footer>

@@ -218,9 +218,8 @@ function StaffView() {
                         <ButtonBelt>
                             <DefaultButton
                                 icon={'sync'}
-                                iconLeft
                                 label={`Recontratar todos (${expiredList.length})`}
-                                disabled={expiredList.length === 0}
+                                type={expiredList.length === 0 ? "disabled" : "default"}
                             />
                         </ButtonBelt>
 

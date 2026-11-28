@@ -98,7 +98,7 @@ function LicenseDialog() {
                 <DefaultButton
                     label="Activar"
                     icon="none"
-                    disabled={validLicenseLength}
+                    type={validLicenseLength ? "disabled" : "default"}
                     onClick={handleRegistration}
                 />
             </div>

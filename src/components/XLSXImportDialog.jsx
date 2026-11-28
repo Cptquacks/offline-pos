@@ -271,7 +271,7 @@ function XLSXImportDialog({ model, optionalFields, onImport, previewComponent: P
                             )
                         }
                     }}
-                    disabled={!readyToImport}
+                    type={!readyToImport ? "disabled" : "default"}
                 />
             </div>
         </div>

@@ -137,9 +137,8 @@ function AutomaticEconomyForm({ currentTrace, closingDay, onClose }) {
                 <DefaultButton
                     label="Cerrar día"
                     icon="cash-register"
-                    type="submit"
-                    disabled={closingDay}
-                    iconLeft
+                    type={closingDay ? "disabled" : "default"}
+                    submit
                 />
             </div>
         </form>

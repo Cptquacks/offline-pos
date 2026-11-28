@@ -50,7 +50,6 @@ function PhoneList({ single = false, onChange, defaultValue }) {
                     <DefaultButton
                         icon="plus"
                         label={'Añadir numero'}
-                        iconLeft
                         onClick={() => setData(prev => [...prev, { 'value': null }])}
                     />
                 }

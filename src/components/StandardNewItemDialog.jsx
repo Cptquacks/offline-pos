@@ -213,7 +213,7 @@ function StandarNewItemDialog(
                 <DefaultButton
                     label={currentFieldData ? 'Editar' : 'Añadir'}
                     icon={currentFieldData ? 'pen-to-square' : 'check'}
-                    disabled={!canAddItem}
+                    type={!canAddItem ? "disabled" : "default"}
                     onClick={async () => {
                         try {
                             await additionCallback(formData)

@@ -115,7 +115,7 @@ function KioskProductItem({ data, onAdd, onRefund }) {
                         label="Vender"
                         icon="shopping-cart"
                         onClick={handleAdd}
-                        disabled={(currentAmount > data.stock) || outOfStock}
+                        type={(currentAmount > data.stock) || outOfStock ? "disabled" : "default"}
                         customColor="bg-green-600"
                     />
                     <DefaultButton

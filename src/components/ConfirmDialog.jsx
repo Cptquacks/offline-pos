@@ -49,7 +49,6 @@ function ConfirmDialog({ label = 'Seguro que desea continuar?', callback }) {
                     label={"Cancelar"}
                     icon={"times"}
                     customColor={"bg-red-600"}
-                    iconLeft
 
                     onClick={closeDialog}
                 />
@@ -57,7 +56,6 @@ function ConfirmDialog({ label = 'Seguro que desea continuar?', callback }) {
                     label={"Aceptar"}
                     icon={"check"}
                     customColor={"bg-green-600"}
-                    iconLeft
 
                     onClick={handleClick}
                 />

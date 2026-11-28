@@ -53,7 +53,7 @@ function EconomyForm({ onSubmit }) {
                     icon="plus"
                     label="Añadir"
                     onClick={() => { }}
-                    type="submit" />
+                    submit />
             </div>
 
             <DatePicker

@@ -72,7 +72,7 @@ function EmployeContractIndicator({ days, onRenew, showButton = true, isLoading 
                             label="Renovar"
                             icon="rotate-left"
                             onClick={() => onRenew()}
-                            loading={isLoading}
+                            type={isLoading ? "loading" : "default"}
                         />
                     }
 

@@ -102,8 +102,8 @@ function AddNoteDialog({ onAdd }) {
                 <DefaultButton
                     icon={'save'}
                     label={'Guardar'}
-                    disabled={isNoteValid}
-                    type="submit"
+                    type={isNoteValid ? "disabled" : "default"}
+                    submit
                 />
             </div>
         </form>

@@ -76,7 +76,7 @@ function TagList({ label, elements, icon, onAdd, onDelete, onModified }) {
                     <DefaultButton
                         icon="plus"
                         label="Añadir"
-                        type="submit"
+                        submit
                     />
                 </form>
             </div>
