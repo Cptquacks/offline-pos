@@ -7,8 +7,7 @@ function DefaultButton(
         type = "default", submit = false, onClick
     }
 ) {
-    const isLoading = type === "loading"
-    const isDisabled = type === "disabled" || isLoading
+    const isDisabled = type === "disabled"
 
     const styling = `
     transition cursor-pointer
